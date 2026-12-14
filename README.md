@@ -25,7 +25,7 @@ Highlights:
 ## Project Structure
 The public repository contains the code and metadata required to understand and reproduce the released experimental pipeline. 
 
-| file | Expected path | Purpose |
+| file | path | purpose |
 | --- | --- | --- |
 | `prepare_data.py` | `src/multigranularity_ablation/prepare_data.py` | Prepare the fixed training, validation, and test sets and check for overlap. |
 | `run_ffl_mfqa150_.py` | `src/run_ffl_mfqa150_v3_promptalign.py` | Score MFQA-e passages with Llama-2, select context, generate answers, and compute F1. |

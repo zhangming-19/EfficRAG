@@ -1,0 +1,18 @@
+# EfficRAG research scripts (Linux, Python 3.10)
+# Install with: python -m pip install -r requirements.txt
+# To match the benchmark's PyTorch CUDA 13.0 build, install this wheel first:
+# python -m pip install torch==2.11.0+cu130 --index-url https://download.pytorch.org/whl/cu130
+
+# Core versions recorded in the experiments
+torch==2.11.0
+transformers[chat-template,sentencepiece]==4.57.6
+numpy==1.24.3
+
+# Device placement, tokenization, and model checkpoints
+accelerate==1.13.0
+tokenizers>=0.22,<0.23
+sentencepiece==0.2.0
+safetensors>=0.4.3,<1
+
+# Used by the efficiency script's plot command
+matplotlib==3.9.4
